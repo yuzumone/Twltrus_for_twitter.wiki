@@ -12,11 +12,6 @@ Launch the application and click the "OAuth" button.
 # Use Twltrus
 ## Home Screen
 After authorization, you'll see home screen on your device. The home screen shows your Timeline, Mentions, User Lists and Searches. 
-
-1. Navigation Drawer
-2. Post your tweets
-3. Show tweets
-
 Twltrus has two navigation methods of ViewPager and Navigation Drawer.
 
 ### Action View
