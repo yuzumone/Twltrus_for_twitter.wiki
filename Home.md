@@ -1,5 +1,5 @@
 # Get started with Twltrus
-Twltrus simple twitter client. Twltrus provides a fresh Twitter experience for your Android devices. Please try it!
+Twltrus is simple twitter client. Twltrus provides a fresh Twitter experience for your Android devices. Please try it!
 
 # Set up Twltrus
 1. Allow install APK file your device  
