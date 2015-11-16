@@ -34,11 +34,6 @@ Open tweet screen when click tweet button on main screen.
 ## Tweet Details Screen
 Tweet details screen displays a tweet infomation.
 
-1. Show the tweet details
-2. Action button for a tweet
-3. Show the Quoted Tweets
-4. Show the additional photos
-
 ## Profile Screen
 Profile screen displays a user information name, screen name, tweet counts, etc. And, you are able to send a reply, follow/unfollow and block/unblock user.
 
