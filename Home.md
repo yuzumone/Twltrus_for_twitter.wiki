@@ -48,4 +48,4 @@ Tweet details screen displays a tweet infomation.
 Profile screen displays a user information name, screen name, tweet counts, etc. And, you are able to send a reply, follow/unfollow and block/unblock user.
 
 # Additional information
-- LICENSE
+- [LICENSE](https://github.com/yuzumone/Twltrus_for_twitter/wiki/LICENSE)
