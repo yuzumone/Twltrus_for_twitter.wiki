@@ -11,7 +11,7 @@ Launch the application and click the "OAuth" button.
 
 # Use Twltrus
 ## Home Screen
-After authorization, you'll see home screen on your device. The home screen shows your Timeline, Mentions, User Lists and Searches. 
+After authorization, you'll see home screen on your device. The home screen shows your Timeline, Mentions, User Lists and Searches.  
 Twltrus has two navigation methods of ViewPager and Navigation Drawer.
 
 ### Action View
